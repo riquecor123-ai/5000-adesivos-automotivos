@@ -90,6 +90,18 @@
       background: linear-gradient(transparent, #152B5C 80%); position: absolute;
     }
 
+    .themes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+    @media (min-width: 48rem) {
+      .themes-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .btn-pulse, .animate-float, .orbit, .hero-glow-bg::before, .hero-glow-bg::after {
         animation: none !important;
@@ -191,7 +203,7 @@
   <!-- ==================== BLOCO 3 · O QUE VOCÊ RECEBE ==================== -->
   <section class="bg-gradient-to-b from-[#0E1C3D] to-[#152B5C] py-16 px-4 text-white relative">
     <div class="absolute top-0 right-0 w-32 h-32 bg-yellow-400/5 blur-2xl pointer-events-none rounded-full"></div>
-    <div class="max-w-3xl mx-auto">
+    <div class="max-w-4xl mx-auto">
       <div class="text-center mb-8">
         <h2 class="handwritten-title text-3xl sm:text-4xl text-white leading-tight mb-2">
           O que você
@@ -202,88 +214,123 @@
         </p>
       </div>
 
-      <!-- Card único translúcido com borda fina -->
-      <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-8 shadow-xl">
-        <!-- Grupo 1: ARTES PARA O SEU VEÍCULO -->
-        <div class="text-[11px] font-display font-extrabold uppercase tracking-widest text-[#FBBF24] mb-3">
-          ARTES PARA O SEU VEÍCULO
-        </div>
-
-        <div>
-          <div class="flex items-start gap-3 py-3.5" style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div>
-              <p class="text-sm sm:text-base font-bold text-white leading-snug">Carros e tuning</p>
-              <p class="text-xs sm:text-sm text-slate-300 font-medium leading-snug mt-0.5">JDM, drift, rebaixados e grafismos esportivos</p>
-            </div>
+      <!-- Grade compacta: 2 colunas no mobile, 3 colunas no desktop -->
+      <div class="themes-grid mb-5">
+        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
+          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+            <img
+              src="assets/tema-01-carros-e-tuning.webp"
+              alt="Carros e tuning"
+              width="720"
+              height="720"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+            />
           </div>
-
-          <div class="flex items-start gap-3 py-3.5" style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div>
-              <p class="text-sm sm:text-base font-bold text-white leading-snug">Picapes e caminhões</p>
-              <p class="text-xs sm:text-sm text-slate-300 font-medium leading-snug mt-0.5">4×4, off-road e carreteiros</p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-3 py-3.5" style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div>
-              <p class="text-sm sm:text-base font-bold text-white leading-snug">Motos e capacetes</p>
-              <p class="text-xs sm:text-sm text-slate-300 font-medium leading-snug mt-0.5">Tanque, paralama e capacete</p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-3 py-3.5" style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div>
-              <p class="text-sm sm:text-base font-bold text-white leading-snug">Faixas e sticker bomb</p>
-              <p class="text-xs sm:text-sm text-slate-300 font-medium leading-snug mt-0.5">Capô, para-brisa e laterais</p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-3 py-3.5" style="border-bottom: 1px solid rgba(255,255,255,0.1);">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div>
-              <p class="text-sm sm:text-base font-bold text-white leading-snug">Caveiras e animais</p>
-              <p class="text-xs sm:text-sm text-slate-300 font-medium leading-snug mt-0.5">Mascotes e tattoo</p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-3 py-3.5">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div>
-              <p class="text-sm sm:text-base font-bold text-white leading-snug">Família e frases</p>
-              <p class="text-xs sm:text-sm text-slate-300 font-medium leading-snug mt-0.5">Casais, humor e mensagens</p>
-            </div>
+          <div class="bg-[#0E1C3D] px-3 py-2 text-center border-t border-white/10">
+            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Carros e tuning</h3>
           </div>
         </div>
 
-        <!-- Grupo 2: EXTRAS -->
-        <div class="text-[11px] font-display font-extrabold uppercase tracking-widest text-[#FBBF24] mt-6 mb-3 pt-5" style="border-top: 1px solid rgba(255,255,255,0.12);">
-          EXTRAS
+        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
+          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+            <img
+              src="assets/tema-02-picapes-e-caminhoes.webp"
+              alt="Picapes e caminhões"
+              width="720"
+              height="720"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+            />
+          </div>
+          <div class="bg-[#0E1C3D] px-3 py-2 text-center border-t border-white/10">
+            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Picapes e caminhões</h3>
+          </div>
         </div>
 
-        <div>
-          <!-- Linha destacada: 300 @ do Instagram -->
-          <div class="flex items-start gap-3 px-3.5 py-3.5 rounded-xl bg-[#F59E0B]/10 border border-[#F59E0B]/35 mb-2">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div class="flex-1">
-              <div class="flex flex-wrap items-center gap-2">
-                <p class="text-sm sm:text-base font-bold text-white leading-snug">300 @ do Instagram em 10 estilos</p>
-                <span class="bg-[#FBBF24] text-[#0E1C3D] font-display font-black text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full">EXCLUSIVO</span>
-              </div>
-              <p class="text-xs sm:text-sm text-[#F3E5AB]/85 font-medium leading-snug mt-0.5">Personalize com o seu perfil em poucos cliques</p>
-            </div>
+        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
+          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+            <img
+              src="assets/tema-03-motos-e-capacetes.webp"
+              alt="Motos e capacetes"
+              width="720"
+              height="720"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+            />
           </div>
+          <div class="bg-[#0E1C3D] px-3 py-2 text-center border-t border-white/10">
+            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Motos e capacetes</h3>
+          </div>
+        </div>
 
-          <div class="flex items-start gap-3 py-3.5" style="border-top: 1px solid rgba(255,255,255,0.1);">
-            <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
-            <div>
-              <p class="text-sm sm:text-base font-bold text-white leading-snug">Passo a passo para personalizar e exportar</p>
-              <p class="text-xs sm:text-sm text-slate-300 font-medium leading-snug mt-0.5">Edite no Canva e prepare seus arquivos para impressão</p>
-            </div>
+        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
+          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+            <img
+              src="assets/tema-04-faixas-e-sticker-bomb.webp"
+              alt="Faixas e sticker bomb"
+              width="720"
+              height="720"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+            />
           </div>
+          <div class="bg-[#0E1C3D] px-3 py-2 text-center border-t border-white/10">
+            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Faixas e sticker bomb</h3>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
+          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+            <img
+              src="assets/tema-05-caveiras-e-animais.webp"
+              alt="Caveiras e animais"
+              width="720"
+              height="720"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+            />
+          </div>
+          <div class="bg-[#0E1C3D] px-3 py-2 text-center border-t border-white/10">
+            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Caveiras e animais</h3>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl overflow-hidden border border-white/15 shadow-lg flex flex-col group">
+          <div class="flex items-center justify-center p-3 bg-white" style="aspect-ratio: 4 / 3;">
+            <img
+              src="assets/tema-06-familia-e-frases.webp"
+              alt="Família e frases"
+              width="720"
+              height="720"
+              loading="eager"
+              decoding="async"
+              class="w-full h-full object-contain select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+            />
+          </div>
+          <div class="bg-[#0E1C3D] px-3 py-2 text-center border-t border-white/10">
+            <h3 class="font-display font-extrabold text-xs sm:text-sm text-white leading-snug">Família e frases</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Extras compactos -->
+      <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-3.5 sm:p-7 space-y-2.5">
+        <div class="flex items-center gap-3 px-3.5 py-2 rounded-xl bg-[#F59E0B]/10 border border-[#F59E0B]/35">
+          <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0">✓</span>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs sm:text-sm font-bold text-white leading-snug">300 @ do Instagram em 10 estilos</span>
+            <span class="bg-[#FBBF24] text-[#0E1C3D] font-display font-black text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full">EXCLUSIVO</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 px-3.5 py-1.5">
+          <span class="w-6 h-6 rounded-full bg-[#16C64F]/20 border border-[#16C64F]/30 text-[#4ADE80] flex items-center justify-center text-xs font-black shrink-0">✓</span>
+          <span class="text-xs sm:text-sm font-semibold text-slate-200 leading-snug">Passo a passo para personalizar no Canva e exportar para impressão</span>
         </div>
       </div>
 
