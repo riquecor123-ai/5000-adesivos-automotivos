@@ -194,7 +194,7 @@
         </p>
       </div>
 
-      <div id="cards-marquee-section" class="relative w-full overflow-hidden flex items-center justify-start py-4 mask-fade-edges min-h-[380px] sm:min-h-[460px] md:min-h-[515px]">
+      <div id="cards-marquee-section" class="relative w-full overflow-hidden flex items-center justify-start py-4 mask-fade-edges">
         <div id="cards-marquee-track" class="flex w-max"></div>
       </div>
     </div>
@@ -732,7 +732,20 @@
   </footer>
 
   <script>
-    const sampleCards = [{"id": 1, "title": "Prévia 01 — Carros e Tuning", "img": "assets/ficha-01.webp", "w": 520, "h": 735}, {"id": 2, "title": "Prévia 02 — Motos e Capacetes", "img": "assets/ficha-02.webp", "w": 520, "h": 735}, {"id": 3, "title": "Prévia 03 — Faixas Esportivas", "img": "assets/ficha-03.webp", "w": 520, "h": 735}, {"id": 4, "title": "Prévia 04 — Sticker Bomb", "img": "assets/ficha-04.webp", "w": 520, "h": 735}, {"id": 5, "title": "Prévia 05 — Picapes e Off-Road", "img": "assets/ficha-05.webp", "w": 520, "h": 735}, {"id": 6, "title": "Prévia 06 — @ do Instagram", "img": "assets/ficha-06.webp", "w": 520, "h": 735}, {"id": 7, "title": "Prévia 07 — Caveiras e Mascotes", "img": "assets/ficha-07.webp", "w": 520, "h": 735}, {"id": 8, "title": "Prévia 08 — Frases e Humor", "img": "assets/ficha-08.webp", "w": 520, "h": 735}, {"id": 9, "title": "Prévia 09 — Família e Casais", "img": "assets/ficha-09.webp", "w": 520, "h": 735}, {"id": 10, "title": "Prévia 10 — Grafismos Esportivos", "img": "assets/ficha-10.webp", "w": 520, "h": 735}];
+    const sampleCards = [
+      { id: 1, title: "Prévia 01 — JDM, Drift e Tuning", img: "assets/carrossel-01.webp", w: 720, h: 720 },
+      { id: 2, title: "Prévia 02 — Sticker Bomb", img: "assets/carrossel-02.webp", w: 720, h: 720 },
+      { id: 3, title: "Prévia 03 — Carreteiros e Estrada", img: "assets/carrossel-03.webp", w: 720, h: 720 },
+      { id: 4, title: "Prévia 04 — Motociclismo e Capacetes", img: "assets/carrossel-04.webp", w: 720, h: 720 },
+      { id: 5, title: "Prévia 05 — Animais e Mascotes", img: "assets/carrossel-05.webp", w: 720, h: 720 },
+      { id: 6, title: "Prévia 06 — Caveiras Estilizadas", img: "assets/carrossel-06.webp", w: 720, h: 720 },
+      { id: 7, title: "Prévia 07 — Família e Casais", img: "assets/carrossel-07.webp", w: 720, h: 720 },
+      { id: 8, title: "Prévia 08 — Símbolos e Grafismos", img: "assets/carrossel-08.webp", w: 720, h: 720 },
+      { id: 9, title: "Prévia 09 — Ilustrações Estilizadas", img: "assets/carrossel-09.webp", w: 720, h: 720 },
+      { id: 10, title: "Prévia 10 — Cartoons e Humor", img: "assets/carrossel-10.webp", w: 720, h: 720 },
+      { id: 11, title: "Prévia 11 — Música e Cultura Urbana", img: "assets/carrossel-11.webp", w: 720, h: 720 },
+      { id: 12, title: "Prévia 12 — Frases e Adesivos Variados", img: "assets/carrossel-12.webp", w: 720, h: 720 }
+    ];
 
     function renderCardsMarquee() {
       const track = document.getElementById("cards-marquee-track");
