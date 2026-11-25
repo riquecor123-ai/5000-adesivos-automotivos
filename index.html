@@ -734,18 +734,21 @@
   <script>
     const sampleCards = [
       { id: 1, title: "Prévia 01 — @ do Instagram · Coleção Racing", img: "assets/carrossel-sg-racing.webp", w: 720, h: 720 },
-      { id: 2, title: "Prévia 02 — Animais e Mascotes", img: "assets/carrossel-05.webp", w: 720, h: 720 },
-      { id: 3, title: "Prévia 03 — Sticker Bomb Urbano", img: "assets/carrossel-sticker-art.webp", w: 720, h: 720 },
-      { id: 4, title: "Prévia 04 — Família e Casais", img: "assets/carrossel-07.webp", w: 720, h: 720 },
-      { id: 5, title: "Prévia 05 — Casais e Namorados", img: "assets/carrossel-namorados.webp", w: 720, h: 720 }
+      { id: 2, title: "Prévia 02 — Faixas Esportivas", img: "assets/carrossel-faixas-sporting.webp", w: 720, h: 720 },
+      { id: 3, title: "Prévia 03 — Animais e Mascotes", img: "assets/carrossel-05.webp", w: 720, h: 720 },
+      { id: 4, title: "Prévia 04 — Faixas Laterais Azuis", img: "assets/carrossel-faixas-azuis.webp", w: 720, h: 720 },
+      { id: 5, title: "Prévia 05 — Sticker Bomb Urbano", img: "assets/carrossel-sticker-art.webp", w: 720, h: 720 },
+      { id: 6, title: "Prévia 06 — Família e Casais", img: "assets/carrossel-07.webp", w: 720, h: 720 },
+      { id: 7, title: "Prévia 07 — Personagens Urbanos", img: "assets/carrossel-personagens-urbanos.webp", w: 720, h: 720 },
+      { id: 8, title: "Prévia 08 — Casais e Namorados", img: "assets/carrossel-namorados.webp", w: 720, h: 720 },
+      { id: 9, title: "Prévia 09 — Unicórnios Estilizados", img: "assets/carrossel-unicornios.webp", w: 720, h: 720 }
     ];
 
     function renderCardsMarquee() {
       const track = document.getElementById("cards-marquee-track");
       if (!track || track.dataset.ready) return;
       track.dataset.ready = "1";
-      const filledCards = [...sampleCards, ...sampleCards];
-      const groupHtml = filledCards.map(c => `
+      const groupHtml = sampleCards.map(c => `
         <div class="flex-shrink-0 w-[260px] sm:w-[320px] md:w-[360px]">
           <img
             src="${c.img}"
