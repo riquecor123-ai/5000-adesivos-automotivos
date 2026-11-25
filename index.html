@@ -733,27 +733,16 @@
 
   <script>
     const sampleCards = [
-      { id: 1, title: "Prévia 01 — Cartela de Adesivos Variados", img: "assets/carrossel-13.webp", w: 720, h: 720 },
-      { id: 2, title: "Prévia 02 — Emblemas e Grafismos", img: "assets/carrossel-14.webp", w: 720, h: 720 },
-      { id: 3, title: "Prévia 03 — JDM, Drift e Tuning", img: "assets/carrossel-01.webp", w: 720, h: 720 },
-      { id: 5, title: "Prévia 05 — Sticker Bomb", img: "assets/carrossel-02.webp", w: 720, h: 720 },
-      { id: 6, title: "Prévia 06 — Carreteiros e Estrada", img: "assets/carrossel-03.webp", w: 720, h: 720 },
-      { id: 7, title: "Prévia 07 — Motociclismo e Capacetes", img: "assets/carrossel-04.webp", w: 720, h: 720 },
-      { id: 8, title: "Prévia 08 — Animais e Mascotes", img: "assets/carrossel-05.webp", w: 720, h: 720 },
-      { id: 9, title: "Prévia 09 — Caveiras Estilizadas", img: "assets/carrossel-06.webp", w: 720, h: 720 },
-      { id: 10, title: "Prévia 10 — Família e Casais", img: "assets/carrossel-07.webp", w: 720, h: 720 },
-      { id: 11, title: "Prévia 11 — Símbolos e Grafismos", img: "assets/carrossel-08.webp", w: 720, h: 720 },
-      { id: 12, title: "Prévia 12 — Ilustrações Estilizadas", img: "assets/carrossel-09.webp", w: 720, h: 720 },
-      { id: 13, title: "Prévia 13 — Cartoons e Humor", img: "assets/carrossel-10.webp", w: 720, h: 720 },
-      { id: 14, title: "Prévia 14 — Música e Cultura Urbana", img: "assets/carrossel-11.webp", w: 720, h: 720 },
-      { id: 15, title: "Prévia 15 — Frases e Adesivos Variados", img: "assets/carrossel-12.webp", w: 720, h: 720 }
+      { id: 1, title: "Prévia 01 — Animais e Mascotes", img: "assets/carrossel-05.webp", w: 720, h: 720 },
+      { id: 2, title: "Prévia 02 — Família e Casais", img: "assets/carrossel-07.webp", w: 720, h: 720 }
     ];
 
     function renderCardsMarquee() {
       const track = document.getElementById("cards-marquee-track");
       if (!track || track.dataset.ready) return;
       track.dataset.ready = "1";
-      const groupHtml = sampleCards.map(c => `
+      const filledCards = [...sampleCards, ...sampleCards, ...sampleCards];
+      const groupHtml = filledCards.map(c => `
         <div class="flex-shrink-0 w-[260px] sm:w-[320px] md:w-[360px]">
           <img
             src="${c.img}"
