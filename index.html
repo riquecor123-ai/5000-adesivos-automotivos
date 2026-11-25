@@ -736,17 +736,15 @@
       { id: 1, title: "Prévia 01 — @ do Instagram · Coleção Racing", img: "assets/carrossel-sg-racing.webp", w: 720, h: 720 },
       { id: 2, title: "Prévia 02 — Animais e Mascotes", img: "assets/carrossel-05.webp", w: 720, h: 720 },
       { id: 3, title: "Prévia 03 — Sticker Bomb Urbano", img: "assets/carrossel-sticker-art.webp", w: 720, h: 720 },
-      { id: 4, title: "Prévia 04 — @ do Instagram · Coleção Extreme", img: "assets/carrossel-sg-extreme.webp", w: 720, h: 720 },
-      { id: 5, title: "Prévia 05 — Família e Casais", img: "assets/carrossel-07.webp", w: 720, h: 720 },
-      { id: 6, title: "Prévia 06 — @ do Instagram · Coleção Off-Road", img: "assets/carrossel-sg-offroad.webp", w: 720, h: 720 },
-      { id: 7, title: "Prévia 07 — @ do Instagram · Coleção Signature", img: "assets/carrossel-sg-signature.webp", w: 720, h: 720 }
+      { id: 4, title: "Prévia 04 — Família e Casais", img: "assets/carrossel-07.webp", w: 720, h: 720 }
     ];
 
     function renderCardsMarquee() {
       const track = document.getElementById("cards-marquee-track");
       if (!track || track.dataset.ready) return;
       track.dataset.ready = "1";
-      const groupHtml = sampleCards.map(c => `
+      const filledCards = [...sampleCards, ...sampleCards];
+      const groupHtml = filledCards.map(c => `
         <div class="flex-shrink-0 w-[260px] sm:w-[320px] md:w-[360px]">
           <img
             src="${c.img}"
