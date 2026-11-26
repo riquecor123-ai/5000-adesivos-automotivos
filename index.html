@@ -105,6 +105,43 @@
       }
     }
 
+    @media (max-width: 767px) {
+      .bonus-card {
+        flex-direction: row !important;
+        text-align: left !important;
+        padding: 1rem !important;
+        gap: 0.875rem;
+        border-radius: 22px !important;
+      }
+      .bonus-thumb {
+        width: 6.5rem !important;
+        height: 6.5rem !important;
+        margin-bottom: 0 !important;
+        flex-shrink: 0;
+      }
+      .bonus-thumb img {
+        max-height: 6.5rem !important;
+      }
+      .bonus-body {
+        min-width: 0;
+        padding-top: 0.25rem;
+      }
+      .bonus-body h3 {
+        font-size: 1rem !important;
+        margin-top: 0.2rem !important;
+        margin-bottom: 0.25rem !important;
+        padding-inline: 0 !important;
+      }
+      .bonus-body > p {
+        margin-bottom: 0.45rem !important;
+        line-height: 1.35 !important;
+      }
+      .bonus-price {
+        justify-content: flex-start !important;
+        margin-top: 0.35rem !important;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .btn-pulse, .animate-float, .orbit, .hero-glow-bg::before, .hero-glow-bg::after {
         animation: none !important;
@@ -396,9 +433,9 @@
   </section>
 
   <!-- ==================== BLOCO 5 · BÔNUS EXCLUSIVOS ==================== -->
-  <section class="bg-gradient-to-b from-[#0E1C3D] to-[#152B5C] py-20 px-4 text-white">
+  <section class="bg-gradient-to-b from-[#0E1C3D] to-[#152B5C] py-16 px-4 text-white">
     <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-12">
+      <div class="text-center mb-8">
         <span class="text-xs font-black uppercase tracking-widest text-[#FBBF24] bg-white/10 px-4 py-1.5 rounded-full border border-white/10 shadow-sm">
           ✨ PRESENTE EXCLUSIVO DO PREMIUM
         </span>
@@ -416,18 +453,18 @@
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
         <!-- Bônus 1 -->
-        <div class="bg-gradient-to-b from-white/10 to-white/5 border border-white/10 hover:border-[#FBBF24]/40 rounded-[32px] p-8 flex flex-col items-center text-center relative overflow-hidden hover:bg-white/10 transition-all duration-300 shadow-xl group">
+        <div class="bonus-card bg-gradient-to-b from-white/10 to-white/5 border border-white/10 hover:border-[#FBBF24]/40 rounded-[32px] p-8 flex flex-col items-center text-center relative overflow-hidden hover:bg-white/10 transition-all duration-300 shadow-xl group">
           <div class="absolute top-0 right-0 bg-[#FBBF24] text-slate-900 font-extrabold text-[11px] px-4 py-1.5 rounded-bl-2xl shadow-sm tracking-wider uppercase">GRÁTIS</div>
-          <div class="mb-6 flex justify-center items-center w-full h-56 sm:h-64">
+          <div class="bonus-thumb mb-6 flex justify-center items-center w-full h-56 sm:h-64">
             <img width="380" height="380" loading="lazy" fetchpriority="low" decoding="async" src="assets/bonus-1.webp" alt="Coleção de Marcas e Logos" class="w-auto h-full max-h-56 sm:max-h-64 object-contain rounded-2xl select-none pointer-events-none transition-transform duration-500 group-hover:scale-105 group-hover:-rotate-1 drop-shadow-[0_10px_20px_rgba(0,0,0,0.3)]" />
           </div>
-          <div class="w-full">
+          <div class="bonus-body w-full">
             <span class="text-xs font-black text-[#FBBF24] tracking-wider uppercase">⚡ BÔNUS 1</span>
             <h3 class="font-display font-black text-xl sm:text-2xl text-white mt-1.5 mb-2 leading-tight tracking-tight px-1">Coleção de Marcas e Logos</h3>
             <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed mb-3">Emblemas e logotipos para dar mais estilo e variedade aos seus adesivos.</p>
-            <div class="flex items-center justify-center gap-2 mt-3">
+            <div class="bonus-price flex items-center justify-center gap-2 mt-3">
               <p class="text-xs text-slate-300 font-semibold line-through">De R$ 19,90</p>
               <p class="text-xs bg-[#16C64F]/20 text-[#16C64F] font-black px-2.5 py-0.5 rounded border border-[#16C64F]/30">POR R$ 0,00</p>
             </div>
@@ -435,16 +472,16 @@
         </div>
 
         <!-- Bônus 2 -->
-        <div class="bg-gradient-to-b from-white/10 to-white/5 border border-white/10 hover:border-[#FBBF24]/40 rounded-[32px] p-8 flex flex-col items-center text-center relative overflow-hidden hover:bg-white/10 transition-all duration-300 shadow-xl group">
+        <div class="bonus-card bg-gradient-to-b from-white/10 to-white/5 border border-white/10 hover:border-[#FBBF24]/40 rounded-[32px] p-8 flex flex-col items-center text-center relative overflow-hidden hover:bg-white/10 transition-all duration-300 shadow-xl group">
           <div class="absolute top-0 right-0 bg-[#FBBF24] text-slate-900 font-extrabold text-[11px] px-4 py-1.5 rounded-bl-2xl shadow-sm tracking-wider uppercase">GRÁTIS</div>
-          <div class="mb-6 flex justify-center items-center w-full h-56 sm:h-64">
+          <div class="bonus-thumb mb-6 flex justify-center items-center w-full h-56 sm:h-64">
             <img width="380" height="380" loading="lazy" fetchpriority="low" decoding="async" src="assets/bonus-2.webp" alt="Faixas e Apliques" class="w-auto h-full max-h-56 sm:max-h-64 object-contain rounded-2xl select-none pointer-events-none transition-transform duration-500 group-hover:scale-105 group-hover:rotate-1 drop-shadow-[0_10px_20px_rgba(0,0,0,0.3)]" />
           </div>
-          <div class="w-full">
+          <div class="bonus-body w-full">
             <span class="text-xs font-black text-[#FBBF24] tracking-wider uppercase">⚡ BÔNUS 2</span>
             <h3 class="font-display font-black text-xl sm:text-2xl text-white mt-1.5 mb-2 leading-tight tracking-tight px-1">Faixas e Apliques</h3>
             <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed mb-3">Faixas laterais, de capô e tampa traseira, apliques de para-brisa e padrões xadrez.</p>
-            <div class="flex items-center justify-center gap-2 mt-3">
+            <div class="bonus-price flex items-center justify-center gap-2 mt-3">
               <p class="text-xs text-slate-300 font-semibold line-through">De R$ 19,90</p>
               <p class="text-xs bg-[#16C64F]/20 text-[#16C64F] font-black px-2.5 py-0.5 rounded border border-[#16C64F]/30">POR R$ 0,00</p>
             </div>
@@ -452,16 +489,16 @@
         </div>
 
         <!-- Bônus 3 -->
-        <div class="bg-gradient-to-b from-white/10 to-white/5 border border-white/10 hover:border-[#FBBF24]/40 rounded-[32px] p-8 flex flex-col items-center text-center relative overflow-hidden hover:bg-white/10 transition-all duration-300 shadow-xl group">
+        <div class="bonus-card bg-gradient-to-b from-white/10 to-white/5 border border-white/10 hover:border-[#FBBF24]/40 rounded-[32px] p-8 flex flex-col items-center text-center relative overflow-hidden hover:bg-white/10 transition-all duration-300 shadow-xl group">
           <div class="absolute top-0 right-0 bg-[#FBBF24] text-slate-900 font-extrabold text-[11px] px-4 py-1.5 rounded-bl-2xl shadow-sm tracking-wider uppercase">GRÁTIS</div>
-          <div class="mb-6 flex justify-center items-center w-full h-56 sm:h-64">
+          <div class="bonus-thumb mb-6 flex justify-center items-center w-full h-56 sm:h-64">
             <img width="380" height="380" loading="lazy" fetchpriority="low" decoding="async" src="assets/bonus-3.webp" alt="300 Modelos de @ do Instagram" class="w-auto h-full max-h-56 sm:max-h-64 object-contain rounded-2xl select-none pointer-events-none transition-transform duration-500 group-hover:scale-105 group-hover:-rotate-1 drop-shadow-[0_10px_20px_rgba(0,0,0,0.3)]" />
           </div>
-          <div class="w-full">
+          <div class="bonus-body w-full">
             <span class="text-xs font-black text-[#FBBF24] tracking-wider uppercase">⚡ BÔNUS 3</span>
             <h3 class="font-display font-black text-xl sm:text-2xl text-white mt-1.5 mb-2 leading-tight tracking-tight px-1">300 Modelos de @ do Instagram (10 estilos)</h3>
             <p class="text-xs sm:text-sm text-slate-200/90 leading-relaxed mb-3">Personalize com o seu perfil e divulgue seu Instagram onde você passar.</p>
-            <div class="flex items-center justify-center gap-2 mt-3">
+            <div class="bonus-price flex items-center justify-center gap-2 mt-3">
               <p class="text-xs text-slate-300 font-semibold line-through">De R$ 19,90</p>
               <p class="text-xs bg-[#16C64F]/20 text-[#16C64F] font-black px-2.5 py-0.5 rounded border border-[#16C64F]/30">POR R$ 0,00</p>
             </div>
